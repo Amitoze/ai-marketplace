@@ -122,7 +122,7 @@ decision will be reviewed and by when.
 
 ## Every type: edge cases and data considerations
 
-Raised in round 3 of every case. Pick two from each list that bite on
+Raised in round 4 of every case. Pick two from each list that bite on
 the case in hand. Credit any the user raises unprompted.
 
 **Data considerations**
